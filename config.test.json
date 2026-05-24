@@ -1,0 +1,14 @@
+{
+  "_comment": "TEST config — points at tmp folder, safe to run",
+  "directories": [
+    {
+      "path": "./tmp/test_uploads",
+      "retention_days": 180,
+      "description": "Test uploads directory (tmp)",
+      "exclusions": {
+        "filenames": [],
+        "extensions": [".conf"]
+      }
+    }
+  ]
+}

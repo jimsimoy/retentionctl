@@ -1,0 +1,32 @@
+# Live config — contains real server paths; never commit
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Logs — generated at runtime
+*.log
+
+# Test / temp output files (keep directory structure via .gitkeep)
+tmp/**
+!tmp/
+!tmp/test_uploads/
+!tmp/test_uploads/.gitkeep
+!tmp/test_uploads/keep_me.conf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

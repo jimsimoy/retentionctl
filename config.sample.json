@@ -1,0 +1,23 @@
+{
+  "_comment": "Sample configuration for automated-file-retention-cleaner.py",
+  "directories": [
+    {
+      "path": "/path/to/directory",
+      "retention_days": 180,
+      "description": "Human-readable label for logs",
+      "exclusions": {
+        "filenames": ["important.txt", ".gitkeep"],
+        "extensions": [".log", ".conf"]
+      }
+    },
+    {
+      "path": "/another/directory",
+      "retention_days": 30,
+      "description": "Short-lived temp files",
+      "exclusions": {
+        "filenames": [],
+        "extensions": []
+      }
+    }
+  ]
+}

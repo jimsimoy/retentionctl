@@ -1,0 +1,7 @@
+# /etc/cron.d/retentionctl
+# Runs retentionctl daily at 1:30 AM as root.
+# Adjust the script path and schedule to match your environment.
+#
+# Fields: minute hour day month weekday user command
+
+30 1 * * * root /usr/bin/python3 /opt/server_scripts/retentionctl/automated-file-retention-cleaner.py --config /opt/server_scripts/retentionctl/config.json
